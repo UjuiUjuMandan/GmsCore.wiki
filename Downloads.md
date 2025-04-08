@@ -14,6 +14,3 @@ Official releases/nightlies: [Github release page](https://github.com/microg/and
 
 ### microG Companion (FakeStore)
 Official releases: [GitHub release page](https://github.com/microg/android_packages_apps_GmsCore/releases) and [download website](https://microg.org/dl/)
-
-### BlankStore
-Official releases: [GitHub release page](https://github.com/mar-v-in/BlankStore/releases)
