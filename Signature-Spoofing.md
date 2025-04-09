@@ -29,7 +29,7 @@ As alternative, you can also **patch your already-installed ROM** using one of t
 
 **NOTE 1:** Most patchers require that the ROM to be patched is _NOT odexed_.
 
-**NOTE 2**: These patchers have not yet been updated with the latest changes of the signature spoofing patch needed to make microG work properly with recent apps (they still work properly only on Android < 9)
+**NOTE 2**: These patchers have not yet been updated with the latest changes of the signature spoofing patch needed to make microG work properly with recent apps (they still work properly only on Android < 9).
 
 ### Source patches
 
@@ -37,7 +37,7 @@ If you are a **ROM developer** or just do **custom builds** for whatever reason,
 Once you've downloaded the correct patch for your build version, change to the `frameworks/base` directory of your build tree and run `patch -p1 -i "path/to/where/you/saved/the/patch"`, changing the path to the appropriate path of where you saved the patch file.
 If it runs without error, your build will have Signature Spoofing enabled.
 
-**NOTE:** The signature spoofing patches have not yet been updated with the latest changes, so it is not currently possible to fool the updated signature check code with these patches.
+**NOTE:** These signature spoofing patches have not yet been updated with the latest changes needed to make microG work properly with recent apps (they still work properly only on Android < 9).
 
 ### Verify signature spoofing
 
