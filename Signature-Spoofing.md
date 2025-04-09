@@ -27,7 +27,9 @@ As alternative, you can also **patch your already-installed ROM** using one of t
 - Using [Tingle by ale5000](https://github.com/ale5000-git/tingle);
 - Using [Haystack by Lanchon](https://github.com/Lanchon/haystack) (Haystack can, optionally, add a simple UI to control spoofing, similar to the one offered by OmniROM 5).
 
-**NOTE:** Most patchers require that the ROM to be patched is _NOT odexed_.
+**NOTE 1:** Most patchers require that the ROM to be patched is _NOT odexed_.
+
+**NOTE 2**: These patchers have not yet been updated with the latest changes of the signature spoofing patch needed to make them work with recent apps (they still work properly only on Android < 9)
 
 ### Source patches
 
