@@ -16,15 +16,33 @@ The following ROMs have out-of-box support for signature spoofing.
 
 Also there is another maintained list of [custom ROMs that include the signature spoofing patch](https://forum.xda-developers.com/showpost.php?p=71042083).
 
+### Xposed module
 
-If you have the **Xposed Framework** installed, the following module will enable signature spoofing: [FakeGApps by thermatk](http://repo.xposed.info/module/com.thermatk.android.xf.fakegapps)
+If you have the **Xposed Framework** installed, the following module will add support for signature spoofing: [FakeGApps fork by whew-inc](https://github.com/whew-inc/FakeGApps)
 
-Xposed solution for android 11 and 12 consists of the magisk modules "Riru" and "Riru - LSPosed" and [FakeGApps fork by whew-inc](https://github.com/whew-inc/FakeGApps/releases)
+### ROM patchers
 
-You can also **patch your already-install ROM** (up to android 10) by flashing [NanoDroid-patcher](https://github.com/Nanolx/NanoDroid), without any computer interaction. It will auto-patch every updated ROM.
+As alternative, you can also **patch your already-installed ROM** using one of these methods:
+- Using [NanoDroid-patcher by Nanolx](https://gitlab.com/Nanolx/NanoDroid) (up to Android 11), without any computer interaction and it will auto-patch every updated ROM;
+- Using [Tingle by ale5000](https://github.com/ale5000-git/tingle);
+- Using [Haystack by Lanchon](https://github.com/Lanchon/haystack) (Haystack can, optionally, add a simple UI to control spoofing, similar to the one offered by OmniROM 5).
 
-Finally, if you have **Root**, but are not using Xposed, you can try patching your already-installed ROM using [Needle by moosd](https://github.com/moosd/Needle) (or its fork [Tingle by ale5000](https://github.com/ale5000-git/tingle)) or [Haystack by Lanchon](https://github.com/Lanchon/haystack). Haystack can optionally add a simple UI to control spoofing similar to the one offered by OmniROM 5. Note that all 3 patchers require that the ROM to be patched is **not odexed**.
+**NOTE:** Most patchers require that the ROM to be patched is _NOT odexed_.
 
-If you are a **ROM developer** or just do **custom builds** for whatever reason, you can download and include the patch from [here](https://github.com/lineageos4microg/docker-lineage-cicd/tree/master/src/signature_spoofing_patches). Once you've downloaded the correct patch for your build version, change to the `frameworks/base` directory of your build tree and run `patch -p1 -i "path/to/where/you/saved/the/patch"`, changing the path to the appropriate path of where you saved the patch file. If it runs without error, your build will have Signature Spoofing enabled.
+### Source patches
 
-microG GmsCore tests and diagnoses signature spoofing, but unfortunately it cannot be installed on devices that have Google services. For testing on such devices you can use [Signature Spoofing Checker](https://github.com/Lanchon/sigspoof-checker) instead.
+If you are a **ROM developer** or just do **custom builds** for whatever reason, you can download and include the patch from [here](https://github.com/microg/patches) or [here](https://github.com/lineageos4microg/docker-lineage-cicd/tree/HEAD/src/signature_spoofing_patches).
+Once you've downloaded the correct patch for your build version, change to the `frameworks/base` directory of your build tree and run `patch -p1 -i "path/to/where/you/saved/the/patch"`, changing the path to the appropriate path of where you saved the patch file.
+If it runs without error, your build will have Signature Spoofing enabled.
+
+**NOTE:** The signature spoofing patches have not yet been updated with the latest changes, so it is not currently possible to fool the updated signature check code with these patches.
+
+### Verify signature spoofing
+
+microG Services tests and diagnoses signature spoofing but, unfortunately, it cannot be installed on devices that have Google Play Services.
+
+For testing on such devices you can use [Signature Spoofing Checker](https://github.com/Lanchon/sigspoof-checker) instead.
+
+**NOTE 1:** Unfortunately, many ROMs only enable signature spoofing for microG, which makes Signature Spoofing Checker almost useless.
+
+**NOTE 2:** Signature Spoofing Checker has not been updated in a while, so it is not able to fully verify the updated signature spoofing patches.
