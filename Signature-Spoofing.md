@@ -18,12 +18,12 @@ Also there is another maintained list of [custom ROMs that include the signature
 
 ### Xposed module
 
-If you have the **Xposed Framework** installed, the following module will add support for signature spoofing: [FakeGApps fork by whew-inc](https://github.com/whew-inc/FakeGApps)
+If you have the **Xposed Framework** installed, the following module will add support for signature spoofing: [FakeGApps fork by whew-inc](https://github.com/whew-inc/FakeGApps) (for Android 4.0 - 15)
 
 ### ROM patchers
 
 As alternative, you can also **patch your already-installed ROM** using one of these methods:
-- Using [NanoDroid-patcher by Nanolx](https://gitlab.com/Nanolx/NanoDroid) (up to Android 11), without any computer interaction and it will auto-patch every updated ROM;
+- Using [NanoDroid-patcher by Nanolx](https://gitlab.com/Nanolx/NanoDroid) (for Android 4.1 - 14), without any computer interaction and it will auto-patch every updated ROM;
 - Using [Tingle by ale5000](https://github.com/ale5000-git/tingle);
 - Using [Haystack by Lanchon](https://github.com/Lanchon/haystack) (Haystack can, optionally, add a simple UI to control spoofing, similar to the one offered by OmniROM 5).
 
