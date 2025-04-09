@@ -29,7 +29,7 @@ As alternative, you can also **patch your already-installed ROM** using one of t
 
 **NOTE 1:** Most patchers require that the ROM to be patched is _NOT odexed_.
 
-**NOTE 2**: These patchers have not yet been updated with the latest changes of the signature spoofing patch needed to make them work with recent apps (they still work properly only on Android < 9)
+**NOTE 2**: These patchers have not yet been updated with the latest changes of the signature spoofing patch needed to make microG work properly with recent apps (they still work properly only on Android < 9)
 
 ### Source patches
 
