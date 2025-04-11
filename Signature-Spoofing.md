@@ -47,4 +47,4 @@ For testing on such devices you can use [Signature Spoofing Checker](https://git
 
 Many modern ROMS, such as those based on LineageOS, now use a signature spoofing method that is tied to microG (only the officially signed one). Therefore 3rd-party signature spoofing testers will not accurately reflect the signature spoofing status on such ROMs; in these cases you can only use the Self-Check page of microG.
 
-**NOTE:** Signature Spoofing Checker has not been updated in a while, so it is not able to fully verify the updated signature spoofing patches.
+**NOTE:** Signature Spoofing Checker has not been updated since 2018, so it cannot check for the latest changes to the signature checking code made by Google, starting from 2024-11. Please ask your ROM maintainers if they have imported the changes necessary to fully support microG after these changes made by Google.
