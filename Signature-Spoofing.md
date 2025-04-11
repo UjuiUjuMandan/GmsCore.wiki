@@ -41,7 +41,7 @@ If it runs without error, your build will have Signature Spoofing enabled.
 
 ### Verify signature spoofing
 
-microG Services tests and diagnoses signature spoofing but, unfortunately, it cannot be installed on devices that have Google Play Services.
+microG Services tests and diagnoses signature spoofing but, unfortunately, it cannot be installed on devices that already have Google Play Services installed.
 
 For testing on such devices you can use [Signature Spoofing Checker](https://github.com/Lanchon/sigspoof-checker) instead.
 
