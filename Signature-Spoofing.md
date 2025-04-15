@@ -20,6 +20,8 @@ Also there is another maintained list of [custom ROMs that include the signature
 
 If you have the **Xposed Framework** installed, the following module will add support for signature spoofing: [FakeGApps fork by whew-inc](https://github.com/whew-inc/FakeGApps) (for Android 4.0 - 15)
 
+**PS:** If you need to install Xposed, you can find a still active open source version [here](https://github.com/JingMatrix/LSPosed).
+
 ### ROM patchers
 
 As alternative, you can also **patch your already-installed ROM** using one of these methods:
