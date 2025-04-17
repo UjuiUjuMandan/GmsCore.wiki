@@ -7,7 +7,7 @@
   * Open the system phone app and dial `*#*#2432546#*#*` (or `*#*#CHECKIN#*#*`) to manually register the device as described [here](https://github.com/microg/GmsCore/issues/439#issuecomment-433018720).
   * If typing via the keypad does not work, [check this out](https://github.com/microg/GmsCore/issues/660):
 (execute as root) `adb shell am broadcast -a android.provider.Telephony.SECRET_CODE -d android_secret_code://2432546 --receiver-include-background`
-* If you tried everything above and Cloud Messaging shows to be registered in microG, but no apps show up and the Push Notification Tester fails to register, try the following steps from [this Reddit thread](https://www.reddit.com/r/MicroG/comments/kuhgse/device_registration_and_push_notifications/girx53t/?context=3):
+* If you tried everything above and Cloud Messaging shows to be registered in microG, but no apps show up and the Push Notification Tester fails to register, try the following steps from [this Reddit thread](https://www.reddit.com/r/MicroG/comments/kuhgse/device_registration_and_push_notifications/girx53t/):
   * disable both cloud messaging and Google device registration and reboot
   * enable only Google device registration and reboot
   * enable Cloud messaging and reboot  
