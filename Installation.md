@@ -2,11 +2,12 @@ Please review the [Prerequisites](https://github.com/microg/GmsCore/wiki/Prerequ
 
 1. **Install the apk of microG Services** (see note at the bottom) as provided in the [download section](https://github.com/microg/GmsCore/wiki/Downloads) or in the microG F-Droid repository.
    * If you built *GmsCore* using gradle, you can use ```adb install <filename>``` on your computer.
-2. **Install the apk of microG Services Framework Proxy** as provided in the [download section](https://github.com/microg/GmsCore/wiki/Downloads) if you want to use legacy Google Cloud Messaging push notifications.
-   * The _microG Services Framework Proxy_ version does not need to match the _microG Services_ version.
-3. **Install the apk of microG Companion (or Play Store)**
+2. **Install the apk of microG Companion (or alternatively the official Play Store)**.
    * If you have Play Store installed, skip this step.
-   * Install the apk of _microG Companion_ as provided in the [download section](https://github.com/microg/GmsCore/wiki/Downloads).
+   * The apk of _microG Companion_ can be found in the [download section](https://github.com/microg/GmsCore/wiki/Downloads).
+3. **Install the apk of microG Services Framework Proxy** as provided in the [download section](https://github.com/microg/GmsCore/wiki/Downloads).
+   * It is needed to use the legacy "Device to Cloud Messaging" (C2DM) push messaging system.
+   * The _microG Services Framework Proxy_ version does not need to match the _microG Services_ version.
 4. **Open the microG Settings**, which are available in the launcher now. If you want to use any Google services (Log-In, Cloud Messaging), tick both checkboxes for background services. This is the only supported setup, but you are free to disable them if you like playing with fire. You can also open the UnifiedNlp settings to enable the location backends of your choice.
 5. **Reboot your device**. If you skip this step, everything unwanted is possible.
 6. **Disable Battery Optimization**, if you use Android 6 (Marshmallow) or above. Ensure that it is disabled for microG Services Core in System Settings > Battery > Menu > Battery optimization. Note that this is the case for the original Play Services, as it is required to keep a stable background connection.
