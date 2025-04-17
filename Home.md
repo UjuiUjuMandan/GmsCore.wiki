@@ -16,9 +16,10 @@ microG GmsCore is a free software reimplementation of Google's Play Services. It
 Your Android system needs to support [signature spoofing](https://github.com/microg/android_packages_apps_GmsCore/wiki/Signature-Spoofing) so GmsCore can pretend the existence of the official Play Services to applications calling Google APIs. See the linked page to know about ROM providing out-of-the-box support and what you can do about the other ones.
 
 ### Modules
-GmsCore includes the Unified Network Location Provider module (UnifiedNlp) which handles application calls to Google's network location provider. It relies on location and address lookup backends which must be installed separately. For more information on UnifiedNlp and its backends, please refer to the [module's wiki](https://github.com/microg/android_packages_apps_UnifiedNlp/wiki).
+GmsCore includes the Unified Network Location Provider module (UnifiedNlp) which handles application calls to Google's network location provider.
 
-For a full-working microG setup, you may consider to install a PlayStore replacement application as well as the Services Framework Proxy (GsfProxy) module to provide Google's push messaging service. See also [Installation](https://github.com/microg/android_packages_apps_GmsCore/wiki/Installation).
+For a full-working microG setup, you must also install a Play Store replacement application (like _microG Companion_).
+See [installation](https://github.com/microg/GmsCore/wiki/Installation).
 
 ### Project status
 The current status of implemented APIs is documented [on this wiki page](https://github.com/microg/android_packages_apps_GmsCore/wiki/Implementation-Status).
