@@ -3,8 +3,8 @@ Please review the [Prerequisites](https://github.com/microg/GmsCore/wiki/Prerequ
 1. **Install the apk of microG Services** (see note at the bottom) as provided in the [download section](https://github.com/microg/GmsCore/wiki/Downloads) or in the microG F-Droid repository.
    * If you built *GmsCore* using gradle, you can use ```adb install <filename>``` on your computer.
 2. **Install the apk of microG Services Framework Proxy** as provided in the [download section](https://github.com/microg/GmsCore/wiki/Downloads) if you want to use legacy Google Cloud Messaging push notifications.
-   * The GsfProxy version does not need to match the GmsCore.apk version and is installable without higher privileges.
-3. **Install the apk of a store**
+   * The _microG Services Framework Proxy_ version does not need to match the _microG Services_ version.
+3. **Install the apk of microG Companion (or Play Store)**
    * If you have Play Store installed, skip this step.
    * Install the apk of _microG Companion_ as provided in the [download section](https://github.com/microg/GmsCore/wiki/Downloads).
 4. **Open the microG Settings**, which are available in the launcher now. If you want to use any Google services (Log-In, Cloud Messaging), tick both checkboxes for background services. This is the only supported setup, but you are free to disable them if you like playing with fire. You can also open the UnifiedNlp settings to enable the location backends of your choice.
