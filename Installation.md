@@ -14,4 +14,4 @@ Please review the [Prerequisites](https://github.com/microg/GmsCore/wiki/Prerequ
 **NOTE 1:** On Android 7 (or later) an [additional patch](https://github.com/microg/UnifiedNlp/blob/HEAD/patches/android_frameworks_base-N.patch) is needed to make location work, or alternatively:
 *  You can install **GmsCore.apk** as a privileged system app (by putting it inside `/system/priv-app/GmsCore/` using `adb push`).
 
-**NOTE 2:** You can safely uninstall DroidGuard Helper and all UnifiedNlp backends if you installed them before, since now everything is integrated inside _microG Services_.
+**NOTE 2:** You can safely uninstall _microG DroidGuard Helper_ and all _UnifiedNlp_ backends if you installed them before, since now everything is integrated inside _microG Services_.
