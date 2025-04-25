@@ -9,10 +9,10 @@ You can use the following QR-Code to add the repository to F-Droid on your phone
 As microG apps are in rapid development, please consider using the F-Droid repository to always have the newest version. If you know what you are doing, you can find links to APKs below.
 
 ### microG Services (GmsCore)
-Official releases/nightlies: [GitHub release page](https://github.com/microg/GmsCore/releases/latest) and [download website](https://microg.org/dl/)
+Official releases: [GitHub release page](https://github.com/microg/GmsCore/releases/latest) and [download website](https://microg.org/dl/)
 
 ### microG Services Framework Proxy (GsfProxy)
-Official releases/nightlies: [Github release page](https://github.com/microg/GsfProxy/releases/latest) and [download website](https://microg.org/dl/)
+Official releases: [Github release page](https://github.com/microg/GsfProxy/releases/latest) and [download website](https://microg.org/dl/)
 
 ### microG Companion (FakeStore)
 Official releases: [GitHub release page](https://github.com/microg/GmsCore/releases/latest) and [download website](https://microg.org/dl/)
