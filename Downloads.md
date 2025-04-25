@@ -11,8 +11,8 @@ As microG apps are in rapid development, please consider using the F-Droid repos
 ### microG Services (GmsCore)
 Official releases: [GitHub release page](https://github.com/microg/GmsCore/releases/latest) and [download website](https://microg.org/dl/)
 
-### microG Services Framework Proxy (GsfProxy)
-Official releases: [Github release page](https://github.com/microg/GsfProxy/releases/latest) and [download website](https://microg.org/dl/)
-
 ### microG Companion (FakeStore)
 Official releases: [GitHub release page](https://github.com/microg/GmsCore/releases/latest) and [download website](https://microg.org/dl/)
+
+### microG Services Framework Proxy (GsfProxy)
+Official releases: [Github release page](https://github.com/microg/GsfProxy/releases/latest) and [download website](https://microg.org/dl/)
