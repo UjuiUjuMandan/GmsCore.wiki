@@ -6,7 +6,7 @@ Please review the [Prerequisites](https://github.com/microg/GmsCore/wiki/Prerequ
    * If you have Play Store installed, skip this step.
    * The apk of _microG Companion_ can be found in the [download section](https://github.com/microg/GmsCore/wiki/Downloads).
 3. **Optionally install the apk of microG Services Framework Proxy** as provided in the [download section](https://github.com/microg/GmsCore/wiki/Downloads).
-   * It is mainly needed just to use the legacy "Device to Cloud Messaging" (C2DM) push messaging system.
+   * It is needed to use the legacy "Device to Cloud Messaging" (C2DM) push messaging system; in most cases you probably won't need it.
    * The _microG Services Framework Proxy_ version does not need to match the _microG Services_ version.
 4. **Open the microG Settings**, which are available in the launcher now. If you want to use any Google services (Log-In, Cloud Messaging), tick both checkboxes for background services. This is the only supported setup, but you are free to disable them if you like playing with fire. You can also open the UnifiedNlp settings to enable the location backends of your choice.
 5. **Reboot your device**. If you skip this step, everything unwanted is possible.
