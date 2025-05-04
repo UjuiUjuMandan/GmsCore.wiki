@@ -7,6 +7,7 @@ The following ROMs have out-of-box support for signature spoofing.
 * [CarbonROM](https://carbonrom.org/): microG will ask for Signature Spoofing authorization
 * [crDroid](https://crdroid.net/): microG will ask for Signature Spoofing authorization
 * [/e/](https://e.foundation): Bundled with microG
+* [HarmonyOS](https://www.harmonyos.com)
 * [iodéOS](https://iode.tech): Bundled with microG
 * [LineageOS](https://lineageos.org/) (builds from 2024/02/26): Signature spoofing is enabled only for microG
 * [LineageOS for microG](https://lineage.microg.org/): Bundled with microG
